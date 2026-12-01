@@ -1,0 +1,15 @@
+android_app_import {
+    name: "ArchiveTune",
+    apk: "ArchiveTune.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    overrides: [
+        "Twelve",
+        "Eleven",
+        "Music",
+    ],
+}
